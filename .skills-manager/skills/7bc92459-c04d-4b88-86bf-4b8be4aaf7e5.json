@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bc92459-c04d-4b88-86bf-4b8be4aaf7e5",
+  "path": "lark-slides",
+  "path_key": "lark-slides",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-slides",
+    "branch": null
+  }
+}

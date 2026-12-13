@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "099f737e-46e3-4c62-971d-036605922a5a",
+  "name": "Lark",
+  "description": "飞书CLI",
+  "icon": "briefcase",
+  "sort_order": 999
+}

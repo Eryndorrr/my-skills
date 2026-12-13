@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f2053ff-ed6a-4a57-9da2-3a8d6b1966d5",
+  "path": "agent-reach",
+  "path_key": "agent-reach",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "panniantong/agent-reach/agent-reach",
+    "subpath": "agent_reach\\skill",
+    "branch": null
+  }
+}

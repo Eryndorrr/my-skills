@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3c2a7fb-8525-4e9b-a1d2-cd221ef5e95a",
+  "path": "lark-openapi-explorer",
+  "path_key": "lark-openapi-explorer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-openapi-explorer",
+    "branch": null
+  }
+}

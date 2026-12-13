@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d23f9247-be9c-4e29-b2dd-794a9f745ab3",
+  "path": "lark-sheets",
+  "path_key": "lark-sheets",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-sheets",
+    "branch": null
+  }
+}

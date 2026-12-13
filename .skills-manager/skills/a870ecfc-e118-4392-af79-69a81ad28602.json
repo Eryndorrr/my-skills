@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a870ecfc-e118-4392-af79-69a81ad28602",
+  "path": "mokio-interview-skill",
+  "path_key": "mokio-interview-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "wood-q/mokio-interview-skill/mokio-interview-skill",
+    "subpath": "skills\\mokio-interview-skill",
+    "branch": null
+  }
+}

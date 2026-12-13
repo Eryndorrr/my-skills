@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "600abbbb-7297-41ac-8b85-591b90c736c0",
+  "path": "lark-task",
+  "path_key": "lark-task",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-task",
+    "branch": null
+  }
+}

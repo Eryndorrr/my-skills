@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca1a465c-3123-4d21-b023-44869c906cc6",
+  "path": "lark-whiteboard",
+  "path_key": "lark-whiteboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-whiteboard",
+    "branch": null
+  }
+}

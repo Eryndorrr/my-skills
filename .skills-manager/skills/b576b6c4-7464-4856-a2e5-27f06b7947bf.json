@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b576b6c4-7464-4856-a2e5-27f06b7947bf",
+  "path": "lark-mail",
+  "path_key": "lark-mail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-mail",
+    "branch": null
+  }
+}

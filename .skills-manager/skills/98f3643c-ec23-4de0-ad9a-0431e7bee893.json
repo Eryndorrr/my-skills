@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98f3643c-ec23-4de0-ad9a-0431e7bee893",
+  "path": "lark-calendar",
+  "path_key": "lark-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-calendar",
+    "branch": null
+  }
+}

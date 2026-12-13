@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6294f42f-62a2-4cc8-a9de-aa4f0685b6bc",
+  "path": "subagent-driven-development",
+  "path_key": "subagent-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/subagent-driven-development",
+    "subpath": "skills\\subagent-driven-development",
+    "branch": null
+  }
+}

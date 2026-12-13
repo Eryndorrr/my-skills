@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f27ff579-3d53-431e-bd8b-7900b322b5c0",
+  "path": "lark-event",
+  "path_key": "lark-event",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-event",
+    "branch": null
+  }
+}

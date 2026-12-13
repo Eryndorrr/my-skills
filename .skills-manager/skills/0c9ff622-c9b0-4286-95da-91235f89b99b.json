@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c9ff622-c9b0-4286-95da-91235f89b99b",
+  "path": "executing-plans",
+  "path_key": "executing-plans",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/executing-plans",
+    "subpath": "skills\\executing-plans",
+    "branch": null
+  }
+}

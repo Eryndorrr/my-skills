@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4da85be-2b13-4f04-a73e-5b4eb0936514",
+  "path": "lark-approval",
+  "path_key": "lark-approval",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-approval",
+    "branch": null
+  }
+}

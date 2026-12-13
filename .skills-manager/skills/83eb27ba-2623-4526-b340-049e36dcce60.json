@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "83eb27ba-2623-4526-b340-049e36dcce60",
+  "path": "lark-attendance",
+  "path_key": "lark-attendance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-attendance",
+    "branch": null
+  }
+}

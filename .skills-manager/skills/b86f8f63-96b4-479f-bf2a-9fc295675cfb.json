@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b86f8f63-96b4-479f-bf2a-9fc295675cfb",
+  "path": "creating-explainers",
+  "path_key": "creating-explainers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "analyticalmonk/explain-this/creating-explainers",
+    "subpath": "skills\\creating-explainers",
+    "branch": null
+  }
+}

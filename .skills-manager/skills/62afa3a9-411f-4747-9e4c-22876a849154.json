@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62afa3a9-411f-4747-9e4c-22876a849154",
+  "path": "receiving-code-review",
+  "path_key": "receiving-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/receiving-code-review",
+    "subpath": "skills\\receiving-code-review",
+    "branch": null
+  }
+}

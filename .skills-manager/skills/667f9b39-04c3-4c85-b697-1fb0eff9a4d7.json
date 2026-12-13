@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "667f9b39-04c3-4c85-b697-1fb0eff9a4d7",
+  "path": "explaining-codebases",
+  "path_key": "explaining-codebases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "analyticalmonk/explain-this/explaining-codebases",
+    "subpath": "skills\\explaining-codebases",
+    "branch": null
+  }
+}

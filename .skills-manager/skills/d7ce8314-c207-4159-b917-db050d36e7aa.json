@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d7ce8314-c207-4159-b917-db050d36e7aa",
+  "path": "repo-docs",
+  "path_key": "repo-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "yurunchen/repo-docs-skills/repo-docs",
+    "subpath": "skills\\repo-docs",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b2fcd19-30f0-4fd2-aa1b-e5900730f75c",
+  "path": "show-me",
+  "path_key": "show-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "humanlayer/skills/show-me",
+    "subpath": "plugins\\show-me\\skills\\show-me",
+    "branch": null
+  }
+}

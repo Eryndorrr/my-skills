@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f20eb24e-5783-4e4a-909e-dfa2bc2d8c15",
+  "path": "answer-me-with-intelligent-ui",
+  "path_key": "answer-me-with-intelligent-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/OpenBigc/answer-me-with-intelligent-ui",
+    "subpath": "skills\\answer-me-with-intelligent-ui",
+    "branch": null
+  }
+}

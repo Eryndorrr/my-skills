@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8e91330-63d8-47cf-aa1c-2cb2202537b0",
+  "path": "finishing-a-development-branch",
+  "path_key": "finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/finishing-a-development-branch",
+    "subpath": "skills\\finishing-a-development-branch",
+    "branch": null
+  }
+}

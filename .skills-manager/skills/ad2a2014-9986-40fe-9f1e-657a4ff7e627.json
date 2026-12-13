@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad2a2014-9986-40fe-9f1e-657a4ff7e627",
+  "path": "lark-meeting",
+  "path_key": "lark-meeting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-meeting",
+    "branch": null
+  }
+}

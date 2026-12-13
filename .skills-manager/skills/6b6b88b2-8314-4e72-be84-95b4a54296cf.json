@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b6b88b2-8314-4e72-be84-95b4a54296cf",
+  "path": "lark-shared",
+  "path_key": "lark-shared",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-shared",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5c7825d3-7022-4c0e-a1fc-9f69e68db186",
+  "path": "lark-note",
+  "path_key": "lark-note",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-note",
+    "branch": null
+  }
+}

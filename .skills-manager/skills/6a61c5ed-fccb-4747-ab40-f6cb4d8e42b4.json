@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a61c5ed-fccb-4747-ab40-f6cb4d8e42b4",
+  "path": "zread",
+  "path_key": "zread",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zreadai/zread-skill/zread",
+    "subpath": null,
+    "branch": null
+  }
+}

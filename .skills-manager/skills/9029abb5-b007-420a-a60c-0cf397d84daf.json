@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9029abb5-b007-420a-a60c-0cf397d84daf",
+  "path": "lark-contact",
+  "path_key": "lark-contact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-contact",
+    "branch": null
+  }
+}

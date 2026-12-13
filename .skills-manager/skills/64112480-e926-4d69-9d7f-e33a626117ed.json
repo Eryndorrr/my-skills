@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64112480-e926-4d69-9d7f-e33a626117ed",
+  "path": "lark-markdown",
+  "path_key": "lark-markdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-markdown",
+    "branch": null
+  }
+}

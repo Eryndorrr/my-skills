@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd2157d9-bc88-4c38-86c2-ccdfef0d15b2",
+  "path": "verification-before-completion",
+  "path_key": "verification-before-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "obra/superpowers/verification-before-completion",
+    "subpath": "skills\\verification-before-completion",
+    "branch": null
+  }
+}

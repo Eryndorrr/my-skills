@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9dae530-e8b4-49ea-8f35-3f114717f1ee",
+  "path": "find-skills",
+  "path_key": "find-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "vercel-labs/skills/find-skills",
+    "subpath": "skills\\find-skills",
+    "branch": null
+  }
+}

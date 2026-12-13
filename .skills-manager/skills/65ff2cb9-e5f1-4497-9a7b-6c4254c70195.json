@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "65ff2cb9-e5f1-4497-9a7b-6c4254c70195",
+  "path": "fact-checking-explainers",
+  "path_key": "fact-checking-explainers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "analyticalmonk/explain-this/fact-checking-explainers",
+    "subpath": "skills\\fact-checking-explainers",
+    "branch": null
+  }
+}

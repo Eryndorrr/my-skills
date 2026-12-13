@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c605e67a-8478-4147-9bcc-50d037b38791",
+  "path": "lark-apps",
+  "path_key": "lark-apps",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/larksuite/cli.git",
+    "subpath": "skills\\lark-apps",
+    "branch": null
+  }
+}
