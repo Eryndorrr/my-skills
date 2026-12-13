@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9089e7f8-9bbe-46a7-9771-01c7b5670302",
+  "path": "academic-plotting",
+  "path_key": "academic-plotting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "20-ml-paper-writing\\academic-plotting",
+    "branch": null
+  }
+}

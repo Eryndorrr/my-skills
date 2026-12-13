@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "910ec902-8fa2-4cac-8094-e4445e4f0d04",
+  "path": "peft-fine-tuning",
+  "path_key": "peft-fine-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "03-fine-tuning\\peft",
+    "branch": null
+  }
+}

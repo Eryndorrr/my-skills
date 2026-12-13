@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80b242a5-ee19-477f-a922-c2da8f6aadd6",
+  "path": "sentencepiece",
+  "path_key": "sentencepiece",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "02-tokenization\\sentencepiece",
+    "branch": null
+  }
+}

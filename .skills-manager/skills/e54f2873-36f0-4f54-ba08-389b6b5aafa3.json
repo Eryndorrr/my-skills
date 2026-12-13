@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e54f2873-36f0-4f54-ba08-389b6b5aafa3",
+  "path": "stable-diffusion-image-generation",
+  "path_key": "stable-diffusion-image-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\stable-diffusion",
+    "branch": null
+  }
+}

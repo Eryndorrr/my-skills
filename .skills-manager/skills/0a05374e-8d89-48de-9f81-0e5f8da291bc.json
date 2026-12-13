@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a05374e-8d89-48de-9f81-0e5f8da291bc",
+  "path": "instructor",
+  "path_key": "instructor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "16-prompt-engineering\\instructor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faf12479-bfab-4790-8433-8d97ed675cab",
+  "path": "nemo-guardrails",
+  "path_key": "nemo-guardrails",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "07-safety-alignment\\nemo-guardrails",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01e1f1f3-b976-47b7-bd82-2989f2acd71d",
+  "path": "sentence-transformers",
+  "path_key": "sentence-transformers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "15-rag\\sentence-transformers",
+    "branch": null
+  }
+}

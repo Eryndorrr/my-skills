@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "604a11ec-a841-4ed3-8d3b-67ed30c2d094",
+  "path": "gguf-quantization",
+  "path_key": "gguf-quantization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "10-optimization\\gguf",
+    "branch": null
+  }
+}

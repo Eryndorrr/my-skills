@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36f2f7ab-26fb-43b7-9747-79e34e3fbf5d",
+  "path": "autoresearch",
+  "path_key": "autoresearch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "0-autoresearch-skill",
+    "branch": null
+  }
+}

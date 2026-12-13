@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74161574-9a75-48c2-9a18-d09b001c80ed",
+  "path": "grpo-rl-training",
+  "path_key": "grpo-rl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\grpo-rl-training",
+    "branch": null
+  }
+}

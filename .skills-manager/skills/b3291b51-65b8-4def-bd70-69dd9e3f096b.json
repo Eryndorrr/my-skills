@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3291b51-65b8-4def-bd70-69dd9e3f096b",
+  "path": "fine-tuning-serving-openpi",
+  "path_key": "fine-tuning-serving-openpi",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\openpi",
+    "branch": null
+  }
+}

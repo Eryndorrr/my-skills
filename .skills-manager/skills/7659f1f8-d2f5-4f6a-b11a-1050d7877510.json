@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7659f1f8-d2f5-4f6a-b11a-1050d7877510",
+  "path": "moe-training",
+  "path_key": "moe-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "19-emerging-techniques\\moe-training",
+    "branch": null
+  }
+}

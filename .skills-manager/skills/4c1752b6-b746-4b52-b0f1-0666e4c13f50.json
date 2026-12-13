@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c1752b6-b746-4b52-b0f1-0666e4c13f50",
+  "path": "presenting-conference-talks",
+  "path_key": "presenting-conference-talks",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "20-ml-paper-writing\\presenting-conference-talks",
+    "branch": null
+  }
+}

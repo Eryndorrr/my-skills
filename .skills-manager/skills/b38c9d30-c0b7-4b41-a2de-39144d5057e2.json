@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b38c9d30-c0b7-4b41-a2de-39144d5057e2",
+  "path": "fine-tuning-with-trl",
+  "path_key": "fine-tuning-with-trl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\trl-fine-tuning",
+    "branch": null
+  }
+}

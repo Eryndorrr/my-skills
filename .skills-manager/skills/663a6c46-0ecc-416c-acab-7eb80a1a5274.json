@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "663a6c46-0ecc-416c-acab-7eb80a1a5274",
+  "path": "dspy",
+  "path_key": "dspy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "16-prompt-engineering\\dspy",
+    "branch": null
+  }
+}

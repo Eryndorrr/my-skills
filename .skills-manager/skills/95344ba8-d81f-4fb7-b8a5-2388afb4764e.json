@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95344ba8-d81f-4fb7-b8a5-2388afb4764e",
+  "path": "ara-compiler",
+  "path_key": "ara-compiler",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "22-agent-native-research-artifact\\compiler",
+    "branch": null
+  }
+}

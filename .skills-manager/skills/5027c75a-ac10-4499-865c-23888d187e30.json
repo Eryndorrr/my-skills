@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5027c75a-ac10-4499-865c-23888d187e30",
+  "path": "lambda-labs-gpu-cloud",
+  "path_key": "lambda-labs-gpu-cloud",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "09-infrastructure\\lambda-labs",
+    "branch": null
+  }
+}

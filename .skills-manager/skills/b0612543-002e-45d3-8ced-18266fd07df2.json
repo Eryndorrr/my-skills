@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0612543-002e-45d3-8ced-18266fd07df2",
+  "path": "experiment-tracking-swanlab",
+  "path_key": "experiment-tracking-swanlab",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "13-mlops\\swanlab",
+    "branch": null
+  }
+}

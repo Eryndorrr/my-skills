@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eac2f11-4a69-4c79-bb26-245b43597016",
+  "path": "pyvene-interventions",
+  "path_key": "pyvene-interventions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "04-mechanistic-interpretability\\pyvene",
+    "branch": null
+  }
+}

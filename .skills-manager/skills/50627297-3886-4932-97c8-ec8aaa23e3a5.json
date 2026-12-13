@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50627297-3886-4932-97c8-ec8aaa23e3a5",
+  "path": "faiss",
+  "path_key": "faiss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "15-rag\\faiss",
+    "branch": null
+  }
+}

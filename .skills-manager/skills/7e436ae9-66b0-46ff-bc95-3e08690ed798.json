@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e436ae9-66b0-46ff-bc95-3e08690ed798",
+  "path": "evaluating-llms-harness",
+  "path_key": "evaluating-llms-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "11-evaluation\\lm-evaluation-harness",
+    "branch": null
+  }
+}

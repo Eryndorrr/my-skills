@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9062b73-9f63-4e4f-bec5-28959e57f2fa",
+  "path": "evolving-ai-agents",
+  "path_key": "evolving-ai-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "14-agents\\a-evolve",
+    "branch": null
+  }
+}

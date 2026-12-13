@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef345e46-f8fb-48dd-80cc-2d982d8fa45d",
+  "path": "sparse-autoencoder-training",
+  "path_key": "sparse-autoencoder-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "04-mechanistic-interpretability\\saelens",
+    "branch": null
+  }
+}

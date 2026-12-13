@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5600f13-9dea-4916-981f-9ca971bb59bc",
+  "path": "pytorch-lightning",
+  "path_key": "pytorch-lightning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\pytorch-lightning",
+    "branch": null
+  }
+}

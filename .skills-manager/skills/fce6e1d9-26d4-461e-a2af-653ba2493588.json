@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fce6e1d9-26d4-461e-a2af-653ba2493588",
+  "path": "weights-and-biases",
+  "path_key": "weights-and-biases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "13-mlops\\weights-and-biases",
+    "branch": null
+  }
+}

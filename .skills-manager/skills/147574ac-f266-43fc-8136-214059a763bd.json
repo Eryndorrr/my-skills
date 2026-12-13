@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "147574ac-f266-43fc-8136-214059a763bd",
+  "path": "skypilot-multi-cloud-orchestration",
+  "path_key": "skypilot-multi-cloud-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "09-infrastructure\\skypilot",
+    "branch": null
+  }
+}

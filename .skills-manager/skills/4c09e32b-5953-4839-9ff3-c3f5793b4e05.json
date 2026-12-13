@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c09e32b-5953-4839-9ff3-c3f5793b4e05",
+  "path": "outlines",
+  "path_key": "outlines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "16-prompt-engineering\\outlines",
+    "branch": null
+  }
+}

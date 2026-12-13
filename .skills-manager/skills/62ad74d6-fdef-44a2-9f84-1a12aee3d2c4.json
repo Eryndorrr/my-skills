@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "62ad74d6-fdef-44a2-9f84-1a12aee3d2c4",
+  "path": "sglang",
+  "path_key": "sglang",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "12-inference-serving\\sglang",
+    "branch": null
+  }
+}
