@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86fa4e1c-f835-4c7d-9c40-e222a935c915",
+  "path": "transformer-lens-interpretability",
+  "path_key": "transformer-lens-interpretability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "04-mechanistic-interpretability\\transformer-lens",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57cc84e6-b651-4435-b086-684218d6afb3",
+  "path": "slime-rl-training",
+  "path_key": "slime-rl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\slime",
+    "branch": null
+  }
+}

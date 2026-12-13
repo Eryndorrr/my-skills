@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "654529f4-9fb5-495c-b5a7-627aeae7b23d",
+  "path": "crewai-multi-agent",
+  "path_key": "crewai-multi-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "14-agents\\crewai",
+    "branch": null
+  }
+}

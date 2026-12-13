@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fdd3c8c0-2d51-403f-84a4-20d920b7e086",
+  "path": "tensorboard",
+  "path_key": "tensorboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "13-mlops\\tensorboard",
+    "branch": null
+  }
+}

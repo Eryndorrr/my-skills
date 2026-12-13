@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0996991e-6d01-49b5-9b74-5e9789c35d65",
+  "path": "prompt-guard",
+  "path_key": "prompt-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "07-safety-alignment\\prompt-guard",
+    "branch": null
+  }
+}

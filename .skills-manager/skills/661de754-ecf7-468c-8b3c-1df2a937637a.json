@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "661de754-ecf7-468c-8b3c-1df2a937637a",
+  "path": "ray-data",
+  "path_key": "ray-data",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "05-data-processing\\ray-data",
+    "branch": null
+  }
+}

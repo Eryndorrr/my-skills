@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90b13b00-5d72-4007-9e7b-fb84c3c97bf2",
+  "path": "clip",
+  "path_key": "clip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\clip",
+    "branch": null
+  }
+}

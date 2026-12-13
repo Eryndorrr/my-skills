@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40a9c9ce-935d-47b7-bce1-0a67171fd875",
+  "path": "deepspeed",
+  "path_key": "deepspeed",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\deepspeed",
+    "branch": null
+  }
+}

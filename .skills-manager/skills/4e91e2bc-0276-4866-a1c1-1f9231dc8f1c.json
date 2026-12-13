@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e91e2bc-0276-4866-a1c1-1f9231dc8f1c",
+  "path": "ray-train",
+  "path_key": "ray-train",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\ray-train",
+    "branch": null
+  }
+}

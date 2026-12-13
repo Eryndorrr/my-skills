@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "caafc20c-d536-49cc-b501-6253d3d3af20",
+  "path": "hqq-quantization",
+  "path_key": "hqq-quantization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "10-optimization\\hqq",
+    "branch": null
+  }
+}

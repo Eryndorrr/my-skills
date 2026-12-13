@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ea5f0be-01c2-4f38-b320-4d68b133d852",
+  "path": "mamba-architecture",
+  "path_key": "mamba-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "01-model-architecture\\mamba",
+    "branch": null
+  }
+}

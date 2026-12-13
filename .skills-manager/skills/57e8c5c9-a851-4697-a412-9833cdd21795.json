@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57e8c5c9-a851-4697-a412-9833cdd21795",
+  "path": "openrlhf-training",
+  "path_key": "openrlhf-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\openrlhf",
+    "branch": null
+  }
+}

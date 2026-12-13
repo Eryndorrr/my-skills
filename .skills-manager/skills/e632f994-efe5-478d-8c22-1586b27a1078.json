@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e632f994-efe5-478d-8c22-1586b27a1078",
+  "path": "evaluating-cosmos-policy",
+  "path_key": "evaluating-cosmos-policy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\cosmos-policy",
+    "branch": null
+  }
+}

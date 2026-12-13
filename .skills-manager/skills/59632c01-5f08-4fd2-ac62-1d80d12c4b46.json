@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59632c01-5f08-4fd2-ac62-1d80d12c4b46",
+  "path": "huggingface-accelerate",
+  "path_key": "huggingface-accelerate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\accelerate",
+    "branch": null
+  }
+}

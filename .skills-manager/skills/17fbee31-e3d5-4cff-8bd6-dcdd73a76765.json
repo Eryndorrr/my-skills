@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17fbee31-e3d5-4cff-8bd6-dcdd73a76765",
+  "path": "long-context",
+  "path_key": "long-context",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "19-emerging-techniques\\long-context",
+    "branch": null
+  }
+}

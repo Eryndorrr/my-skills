@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ae97e53-b573-42e6-9329-9645bc630b7b",
+  "path": "evaluating-code-models",
+  "path_key": "evaluating-code-models",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "11-evaluation\\bigcode-evaluation-harness",
+    "branch": null
+  }
+}

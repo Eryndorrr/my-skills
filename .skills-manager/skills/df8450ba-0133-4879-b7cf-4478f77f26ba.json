@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df8450ba-0133-4879-b7cf-4478f77f26ba",
+  "path": "pinecone",
+  "path_key": "pinecone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "15-rag\\pinecone",
+    "branch": null
+  }
+}

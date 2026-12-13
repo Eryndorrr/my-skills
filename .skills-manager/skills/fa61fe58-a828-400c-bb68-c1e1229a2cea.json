@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa61fe58-a828-400c-bb68-c1e1229a2cea",
+  "path": "langchain",
+  "path_key": "langchain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "14-agents\\langchain",
+    "branch": null
+  }
+}

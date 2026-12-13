@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49403895-f8f1-4a50-a511-7a44e9bad607",
+  "path": "creative-thinking-for-research",
+  "path_key": "creative-thinking-for-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "21-research-ideation\\creative-thinking-for-research",
+    "branch": null
+  }
+}

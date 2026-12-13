@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "356a2c18-c7e6-4dc2-abd0-c4bfbb17ff2d",
+  "path": "nnsight-remote-interpretability",
+  "path_key": "nnsight-remote-interpretability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "04-mechanistic-interpretability\\nnsight",
+    "branch": null
+  }
+}

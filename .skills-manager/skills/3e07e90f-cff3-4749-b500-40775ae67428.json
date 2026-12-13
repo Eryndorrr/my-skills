@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e07e90f-cff3-4749-b500-40775ae67428",
+  "path": "tensorrt-llm",
+  "path_key": "tensorrt-llm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "12-inference-serving\\tensorrt-llm",
+    "branch": null
+  }
+}

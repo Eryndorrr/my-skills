@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d858e5fa-e548-45ab-96a5-2d9f935e4a50",
+  "path": "simpo-training",
+  "path_key": "simpo-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\simpo",
+    "branch": null
+  }
+}

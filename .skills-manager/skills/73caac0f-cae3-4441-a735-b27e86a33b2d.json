@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "73caac0f-cae3-4441-a735-b27e86a33b2d",
+  "path": "fine-tuning-openvla-oft",
+  "path_key": "fine-tuning-openvla-oft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\openvla-oft",
+    "branch": null
+  }
+}

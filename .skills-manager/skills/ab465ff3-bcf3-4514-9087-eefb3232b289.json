@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab465ff3-bcf3-4514-9087-eefb3232b289",
+  "path": "pytorch-fsdp2",
+  "path_key": "pytorch-fsdp2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\pytorch-fsdp2",
+    "branch": null
+  }
+}

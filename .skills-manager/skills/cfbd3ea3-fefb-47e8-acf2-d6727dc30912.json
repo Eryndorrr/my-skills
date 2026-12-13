@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfbd3ea3-fefb-47e8-acf2-d6727dc30912",
+  "path": "training-llms-megatron",
+  "path_key": "training-llms-megatron",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "08-distributed-training\\megatron-core",
+    "branch": null
+  }
+}

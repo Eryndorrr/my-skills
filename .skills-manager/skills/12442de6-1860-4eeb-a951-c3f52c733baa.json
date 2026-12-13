@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12442de6-1860-4eeb-a951-c3f52c733baa",
+  "path": "torchforge-rl-training",
+  "path_key": "torchforge-rl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\torchforge",
+    "branch": null
+  }
+}

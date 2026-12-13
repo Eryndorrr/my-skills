@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a339c300-78d0-40a2-88e4-64af9748e02a",
+  "path": "mlflow",
+  "path_key": "mlflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "13-mlops\\mlflow",
+    "branch": null
+  }
+}

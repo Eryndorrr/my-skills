@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4bb587a1-b1d3-4787-9a90-1d364714b7c1",
+  "path": "verl-rl-training",
+  "path_key": "verl-rl-training",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "06-post-training\\verl",
+    "branch": null
+  }
+}

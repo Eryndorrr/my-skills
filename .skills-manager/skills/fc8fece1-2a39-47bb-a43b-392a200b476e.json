@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc8fece1-2a39-47bb-a43b-392a200b476e",
+  "path": "implementing-llms-litgpt",
+  "path_key": "implementing-llms-litgpt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "01-model-architecture\\litgpt",
+    "branch": null
+  }
+}

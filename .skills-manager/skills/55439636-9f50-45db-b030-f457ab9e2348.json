@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "55439636-9f50-45db-b030-f457ab9e2348",
+  "path": "nemo-curator",
+  "path_key": "nemo-curator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "05-data-processing\\nemo-curator",
+    "branch": null
+  }
+}

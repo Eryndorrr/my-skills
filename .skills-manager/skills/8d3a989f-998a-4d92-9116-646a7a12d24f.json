@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d3a989f-998a-4d92-9116-646a7a12d24f",
+  "path": "llamaindex",
+  "path_key": "llamaindex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "14-agents\\llamaindex",
+    "branch": null
+  }
+}

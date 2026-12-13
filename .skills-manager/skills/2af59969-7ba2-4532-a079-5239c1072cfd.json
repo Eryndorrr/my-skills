@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2af59969-7ba2-4532-a079-5239c1072cfd",
+  "path": "huggingface-tokenizers",
+  "path_key": "huggingface-tokenizers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "02-tokenization\\huggingface-tokenizers",
+    "branch": null
+  }
+}

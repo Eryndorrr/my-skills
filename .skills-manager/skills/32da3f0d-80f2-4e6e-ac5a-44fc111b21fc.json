@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "32da3f0d-80f2-4e6e-ac5a-44fc111b21fc",
+  "path": "gptq",
+  "path_key": "gptq",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "10-optimization\\gptq",
+    "branch": null
+  }
+}

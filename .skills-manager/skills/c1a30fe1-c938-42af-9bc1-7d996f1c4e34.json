@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1a30fe1-c938-42af-9bc1-7d996f1c4e34",
+  "path": "quantizing-models-bitsandbytes",
+  "path_key": "quantizing-models-bitsandbytes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "10-optimization\\bitsandbytes",
+    "branch": null
+  }
+}

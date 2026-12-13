@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4a3740fb-9d22-4599-8a01-a01b1b28eff9",
+  "path": "optimizing-attention-flash",
+  "path_key": "optimizing-attention-flash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "10-optimization\\flash-attention",
+    "branch": null
+  }
+}

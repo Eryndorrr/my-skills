@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fd49ca9d-7c97-4aec-8360-1883ee41230d",
+  "path": "llama-cpp",
+  "path_key": "llama-cpp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "12-inference-serving\\llama-cpp",
+    "branch": null
+  }
+}

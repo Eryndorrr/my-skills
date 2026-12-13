@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2ecb19f-5db9-4e6a-a641-f699c08ac6eb",
+  "path": "langsmith-observability",
+  "path_key": "langsmith-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "17-observability\\langsmith",
+    "branch": null
+  }
+}

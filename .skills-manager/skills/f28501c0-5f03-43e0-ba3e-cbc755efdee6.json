@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f28501c0-5f03-43e0-ba3e-cbc755efdee6",
+  "path": "distributed-llm-pretraining-torchtitan",
+  "path_key": "distributed-llm-pretraining-torchtitan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "01-model-architecture\\torchtitan",
+    "branch": null
+  }
+}

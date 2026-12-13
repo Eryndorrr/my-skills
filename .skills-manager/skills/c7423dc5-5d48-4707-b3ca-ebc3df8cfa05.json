@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7423dc5-5d48-4707-b3ca-ebc3df8cfa05",
+  "path": "chroma",
+  "path_key": "chroma",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "15-rag\\chroma",
+    "branch": null
+  }
+}

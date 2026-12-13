@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f19cd93d-88d0-4be9-8552-ede04dd5fec8",
+  "path": "constitutional-ai",
+  "path_key": "constitutional-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "07-safety-alignment\\constitutional-ai",
+    "branch": null
+  }
+}

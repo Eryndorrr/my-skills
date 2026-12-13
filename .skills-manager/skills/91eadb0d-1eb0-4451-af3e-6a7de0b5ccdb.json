@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91eadb0d-1eb0-4451-af3e-6a7de0b5ccdb",
+  "path": "llava",
+  "path_key": "llava",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\llava",
+    "branch": null
+  }
+}

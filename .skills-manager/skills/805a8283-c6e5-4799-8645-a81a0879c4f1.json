@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "805a8283-c6e5-4799-8645-a81a0879c4f1",
+  "path": "phoenix-observability",
+  "path_key": "phoenix-observability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "17-observability\\phoenix",
+    "branch": null
+  }
+}

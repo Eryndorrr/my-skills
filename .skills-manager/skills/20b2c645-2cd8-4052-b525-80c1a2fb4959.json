@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20b2c645-2cd8-4052-b525-80c1a2fb4959",
+  "path": "nanogpt",
+  "path_key": "nanogpt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "01-model-architecture\\nanogpt",
+    "branch": null
+  }
+}

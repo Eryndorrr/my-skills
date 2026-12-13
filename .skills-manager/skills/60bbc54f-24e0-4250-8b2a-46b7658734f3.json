@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60bbc54f-24e0-4250-8b2a-46b7658734f3",
+  "path": "qdrant-vector-search",
+  "path_key": "qdrant-vector-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "15-rag\\qdrant",
+    "branch": null
+  }
+}

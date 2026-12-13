@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "940b298e-ca19-4d40-a5f4-7d4868478835",
+  "path": "nemo-evaluator-sdk",
+  "path_key": "nemo-evaluator-sdk",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "11-evaluation\\nemo-evaluator",
+    "branch": null
+  }
+}

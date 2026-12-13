@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e3d05241-1202-48b6-8216-991629cb44d0",
+  "path": "ara-research-manager",
+  "path_key": "ara-research-manager",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "22-agent-native-research-artifact\\research-manager",
+    "branch": null
+  }
+}

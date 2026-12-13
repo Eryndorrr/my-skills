@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e2d8063-c87a-49fc-9456-f41ef5cd6937",
+  "path": "guidance",
+  "path_key": "guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "16-prompt-engineering\\guidance",
+    "branch": null
+  }
+}

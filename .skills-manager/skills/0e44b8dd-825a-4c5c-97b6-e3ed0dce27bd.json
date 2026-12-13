@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e44b8dd-825a-4c5c-97b6-e3ed0dce27bd",
+  "path": "audiocraft-audio-generation",
+  "path_key": "audiocraft-audio-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "18-multimodal\\audiocraft",
+    "branch": null
+  }
+}

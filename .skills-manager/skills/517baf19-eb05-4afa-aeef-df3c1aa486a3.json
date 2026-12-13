@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "517baf19-eb05-4afa-aeef-df3c1aa486a3",
+  "path": "axolotl",
+  "path_key": "axolotl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "03-fine-tuning\\axolotl",
+    "branch": null
+  }
+}

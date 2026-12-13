@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2f806a9e-158d-4dc2-abf8-7a74de70c950",
+  "path": "brainstorming-research-ideas",
+  "path_key": "brainstorming-research-ideas",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "21-research-ideation\\brainstorming-research-ideas",
+    "branch": null
+  }
+}

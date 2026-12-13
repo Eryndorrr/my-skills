@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ace5f01-59c6-4dd3-951c-7d1e1a5707b9",
+  "path": "unsloth",
+  "path_key": "unsloth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+    "subpath": "03-fine-tuning\\unsloth",
+    "branch": null
+  }
+}
