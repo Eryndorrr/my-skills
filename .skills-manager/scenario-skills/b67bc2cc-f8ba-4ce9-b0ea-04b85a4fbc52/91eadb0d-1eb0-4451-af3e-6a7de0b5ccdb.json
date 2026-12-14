@@ -3,5 +3,21 @@
   "scenario_id": "b67bc2cc-f8ba-4ce9-b0ea-04b85a4fbc52",
   "skill_id": "91eadb0d-1eb0-4451-af3e-6a7de0b5ccdb",
   "sort_order": 45,
-  "tools": {}
+  "tools": {
+    "antigravity": true,
+    "claude_code": false,
+    "cline": true,
+    "codebuddy": true,
+    "codex": false,
+    "cursor": true,
+    "gemini_cli": true,
+    "github_copilot": true,
+    "iflow": true,
+    "omp_agent": true,
+    "opencode": true,
+    "qoder": true,
+    "trae": true,
+    "trae_cn": true,
+    "workbuddy": true
+  }
 }

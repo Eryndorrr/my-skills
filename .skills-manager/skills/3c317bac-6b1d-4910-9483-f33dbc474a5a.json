@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c317bac-6b1d-4910-9483-f33dbc474a5a",
+  "path": "writing-prds",
+  "path_key": "writing-prds",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/RefoundAI/lenny-skills/tree/main/skills/writing-prds",
+    "subpath": "skills/writing-prds",
+    "branch": "main"
+  }
+}

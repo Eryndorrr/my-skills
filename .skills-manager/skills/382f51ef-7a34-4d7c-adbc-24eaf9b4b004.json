@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "382f51ef-7a34-4d7c-adbc-24eaf9b4b004",
+  "path": "manage-skills-2",
+  "path_key": "manage-skills-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "xingkongliang/skills-manager/manage-skills",
+    "subpath": "skills\\manage-skills",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fd26750-3fce-4768-9435-c129c684339d",
+  "path": "technical-design-doc-creator",
+  "path_key": "technical-design-doc-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "tech-leads-club/agent-skills/technical-design-doc-creator",
+    "subpath": "packages\\skills-catalog\\skills\\(creation)\\create-technical-design-doc",
+    "branch": null
+  }
+}
