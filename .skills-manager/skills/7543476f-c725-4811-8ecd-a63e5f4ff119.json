@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7543476f-c725-4811-8ecd-a63e5f4ff119",
+  "path": "socratic-tutor",
+  "path_key": "socratic-tutor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "janestreet/agent_skills/socratic-tutor",
+    "subpath": "socratic-tutor",
+    "branch": null
+  }
+}

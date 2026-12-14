@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5f23c24-1cec-4522-981a-1e558d3bb88a",
+  "path": "obsidian-notes-creator",
+  "path_key": "obsidian-notes-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "szeyu/vibe-study-skills/obsidian-notes-creator",
+    "subpath": "skills\\obsidian-notes-creator",
+    "branch": null
+  }
+}
