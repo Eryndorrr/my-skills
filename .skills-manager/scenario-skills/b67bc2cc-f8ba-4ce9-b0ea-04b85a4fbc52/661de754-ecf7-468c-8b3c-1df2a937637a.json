@@ -4,20 +4,20 @@
   "skill_id": "661de754-ecf7-468c-8b3c-1df2a937637a",
   "sort_order": 74,
   "tools": {
-    "antigravity": true,
+    "antigravity": false,
     "claude_code": false,
-    "cline": true,
-    "codebuddy": true,
+    "cline": false,
+    "codebuddy": false,
     "codex": false,
-    "cursor": true,
-    "gemini_cli": true,
-    "github_copilot": true,
-    "iflow": true,
-    "omp_agent": true,
-    "opencode": true,
-    "qoder": true,
-    "trae": true,
-    "trae_cn": true,
-    "workbuddy": true
+    "cursor": false,
+    "gemini_cli": false,
+    "github_copilot": false,
+    "iflow": false,
+    "omp_agent": false,
+    "opencode": false,
+    "qoder": false,
+    "trae": false,
+    "trae_cn": false,
+    "workbuddy": false
   }
 }
