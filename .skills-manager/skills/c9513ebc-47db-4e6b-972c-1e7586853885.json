@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9513ebc-47db-4e6b-972c-1e7586853885",
+  "path": "zotero-cli",
+  "path_key": "zotero-cli",
+  "enabled": true,
+  "tags": [
+    "literature",
+    "research",
+    "zotero"
+  ],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/54yyyu/zotero-mcp/tree/main/src/zotero_mcp/skills/zotero-cli",
+    "subpath": "src/zotero_mcp/skills/zotero-cli",
+    "branch": "main"
+  }
+}

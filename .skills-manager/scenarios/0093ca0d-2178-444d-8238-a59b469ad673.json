@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "0093ca0d-2178-444d-8238-a59b469ad673",
+  "name": "Zotero",
+  "description": "Zotero 文献库：检索、精读 PDF、批注、写回（zotero-cli）",
+  "icon": null,
+  "sort_order": 999
+}
