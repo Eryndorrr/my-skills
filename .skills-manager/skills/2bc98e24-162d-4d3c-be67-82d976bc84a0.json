@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bc98e24-162d-4d3c-be67-82d976bc84a0",
+  "path": "openspec-continue-change",
+  "path_key": "openspec-continue-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-continue-change",
+    "subpath": "skills\\openspec-continue-change",
+    "branch": null
+  }
+}

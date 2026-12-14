@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "326b816a-1e37-44b4-af86-87c7423fe590",
+  "path": "release-openspec",
+  "path_key": "release-openspec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/release-openspec",
+    "subpath": ".agents\\skills\\release-openspec",
+    "branch": null
+  }
+}

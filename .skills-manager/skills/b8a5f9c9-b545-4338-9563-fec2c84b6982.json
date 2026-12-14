@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8a5f9c9-b545-4338-9563-fec2c84b6982",
+  "path": "openspec-propose",
+  "path_key": "openspec-propose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-propose",
+    "subpath": "skills\\openspec-propose",
+    "branch": null
+  }
+}

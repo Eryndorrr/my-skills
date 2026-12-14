@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37ac49f6-717c-4d81-9247-62404917fb80",
+  "path": "openspec-archive-change",
+  "path_key": "openspec-archive-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-archive-change",
+    "subpath": "skills\\openspec-archive-change",
+    "branch": null
+  }
+}

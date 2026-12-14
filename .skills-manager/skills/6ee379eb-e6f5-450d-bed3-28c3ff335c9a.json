@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ee379eb-e6f5-450d-bed3-28c3ff335c9a",
+  "path": "openspec-ff-change",
+  "path_key": "openspec-ff-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-ff-change",
+    "subpath": "skills\\openspec-ff-change",
+    "branch": null
+  }
+}

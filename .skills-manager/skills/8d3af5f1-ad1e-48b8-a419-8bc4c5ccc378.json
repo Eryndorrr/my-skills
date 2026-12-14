@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8d3af5f1-ad1e-48b8-a419-8bc4c5ccc378",
+  "path": "write-openspec-docs",
+  "path_key": "write-openspec-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/write-openspec-docs",
+    "subpath": ".agents\\skills\\write-openspec-docs",
+    "branch": null
+  }
+}

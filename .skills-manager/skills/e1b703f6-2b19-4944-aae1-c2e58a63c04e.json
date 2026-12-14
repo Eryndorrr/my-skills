@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1b703f6-2b19-4944-aae1-c2e58a63c04e",
+  "path": "openspec-new-change",
+  "path_key": "openspec-new-change",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-new-change",
+    "subpath": "skills\\openspec-new-change",
+    "branch": null
+  }
+}

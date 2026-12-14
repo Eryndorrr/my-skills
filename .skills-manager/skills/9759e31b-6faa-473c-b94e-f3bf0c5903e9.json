@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9759e31b-6faa-473c-b94e-f3bf0c5903e9",
+  "path": "openspec-onboard",
+  "path_key": "openspec-onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "fission-ai/openspec/openspec-onboard",
+    "subpath": "skills\\openspec-onboard",
+    "branch": null
+  }
+}
