@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64794b96-2031-434c-b9ec-d886525812b3",
+  "path": "swanlab-skill",
+  "path_key": "swanlab-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "swanhubx/swanlab-skill/swanlab-skill",
+    "subpath": "skills\\swanlab-skill",
+    "branch": null
+  }
+}
